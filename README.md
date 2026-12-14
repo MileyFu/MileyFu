@@ -1,47 +1,74 @@
 # Miley Fu
 
-Director of Developer Relations at [Olares](https://github.com/beclab/Olares) · [CNCF Ambassador](https://www.cncf.io/people/ambassadors/?_sft_lf-country=cn&p=miley-fu) · Founding team, [WasmEdge](https://github.com/WasmEdge/WasmEdge)
+**Local AI & open source** · Director of Developer Relations at [Olares](https://github.com/beclab/Olares)
 
-[Talks and speaker profile](https://sessionize.com/mileyfu/) · [LinkedIn](https://www.linkedin.com/in/mileyfu/) · [X](https://x.com/MileyFu) · [Technical writing](https://www.olares.com/blog/author/miley-fu/)
+[My Olares articles](https://www.olares.com/blog/author/miley-fu/) · [Talks and workshops](https://sessionize.com/mileyfu/) · [CNCF Ambassador](https://www.cncf.io/people/ambassadors/?_sft_lf-country=cn&p=miley-fu) · [LinkedIn](https://www.linkedin.com/in/mileyfu/) · [X](https://x.com/MileyFu)
 
-**If you switch AI tools tomorrow, what happens to everything your assistant remembers?**
+I help people run AI on hardware they control. At Olares, I test local models and self-hosted agents, document what breaks, and write guides people can follow on their own machines.
 
-I work on open-source AI that people can run and maintain on hardware they control. At Olares, I lead developer relations for a self-hosted personal cloud and local AI operating system. Before that, I spent more than six years on the founding team of WasmEdge, a WebAssembly runtime in the Linux Foundation ecosystem.
+**How little hardware does a useful AI task need? What happens to your files and memories when you switch tools?**
 
-I also bring developers together through GOSIM, Kubernetes Community Days and hands-on meetups. I write in English and Chinese.
+Before Olares, I spent more than six years on the founding team of [WasmEdge](https://github.com/WasmEdge/WasmEdge), a WebAssembly runtime in the Linux Foundation ecosystem. I organize open-source conferences and write in English and Chinese.
 
-## Own Your AI · work I’m exploring
+[Local AI at Olares](#local-ai-at-olares) · [Own Your AI](#own-your-ai) · [Community](#open-source-leadership-and-mentoring) · [Talks](#selected-talks) · [CNCF articles](#writing-and-translation-for-cncf)
 
-How can a teacher, a nonprofit or a small team keep an assistant working after an upgrade, a price change or a switch to another provider? One test I’d like to make routine is to back up an assistant on one computer, restore it with a different tool and check what it still knows.
+## Local AI at Olares
 
-I want to publish open tools and plain-language guides that anyone can use without buying a particular product.
+[Olares OS](https://github.com/beclab/Olares) is an open-source personal cloud operating system built on Kubernetes. You can install it on compatible hardware you already own. [Olares One](https://one.olares.com/) is the machine I used for the experiments below.
 
-- **Can it run here?** Measure memory use, speed and task accuracy on everyday machines, including laptops without a dedicated GPU.
-- **What can I take with me?** Keep source documents, instructions, skills and agent memory in formats a person can inspect. Flag what a migration leaves behind.
-- **Who can keep it running?** Give the next maintainer a way to test an upgrade, restore a backup and recover from a failed migration, with instructions in English and Chinese.
+For my agent tests, I used three parts of Olares together. **Market** let me install the agent and memory tools. **Files** held the original documents. **Router** connected Hindsight to local chat and embedding models. When an answer surprised me, I could compare it with both the stored memory and the source document.
 
-## Technical work
+### Can a smaller model still do the job?
 
-### [What two memory systems remembered about the same project](https://www.olares.com/blog/agent-memory-mempalace-vs-hindsight/)
+A bank customer asks about an exchange *fee*. Another asks about an exchange *rate*. Could a two-billion-parameter model reliably send those questions to different support queues?
 
-I gave MemPalace and Hindsight the same fictional kitchen renovation brief and connected each to Hermes Agent. MemPalace retrieved the original note. Hindsight’s planning response treated a delivery date as proof that the cabinets had arrived. That small difference matters when someone is about to book an installer.
+I trained a LoRA adapter for Qwen3.5-2B in Unsloth Studio on Olares One, evaluated predictions in JupyterLab and exported a 1.22 GiB model for llama.cpp. Training and evaluation shared one machine with 24 GB of GPU memory.
 
-For me, a useful migration test has to check whether a person can still trace a claim to the original sentence.
-
-### [A small local classifier for 77 kinds of support requests](https://www.olares.com/blog/unsloth-fine-tuning-olares/)
-
-I used LoRA to fine-tune Qwen3.5-2B on a machine with a 24 GB GPU, evaluated it in JupyterLab and exported a 1.22 GiB model for llama.cpp.
-
-| Evaluation | Result |
+| What I tested | What I measured |
 | --- | --- |
-| BANKING77 test set, 3,080 examples | Accuracy rose from 51.23% to 91.82% after fine-tuning |
-| Separate 154-example pilot | 146 correct with bf16 and 145 with the 4-bit GGUF export |
+| Classify 3,080 BANKING77 requests across 77 categories | 51.23% accuracy for the baseline and 91.82% for the fine-tuned bf16 model |
+| Run the same 154 pilot questions through two configurations | 146 correct with bf16 and 145 with the 4-bit GGUF export in llama.cpp |
 
-The pilot changed both precision and inference engine. The file size tells us how much to download. Measuring the RAM and time needed to finish a task on a laptop is a separate experiment.
+The 4-bit export came within one correct answer of bf16 on the pilot. Both precision and inference engine changed, and I haven’t tested the export on all 3,080 examples. Next I want to measure peak RAM, response time and accuracy on a laptop without a dedicated GPU.
 
-### [WasmEdge, Rust and WebAssembly](https://www.cncf.io/blog/2023/10/30/rust-webassembly-building-infrastructure-for-large-language-model-ecosystems/)
+[My experiment and evaluation method](https://www.olares.com/blog/unsloth-fine-tuning-olares/) · [Unsloth on Olares](https://www.olares.com/docs/use-cases/unsloth) · [How Olares allocates GPU resources](https://www.olares.com/docs/manual/olares/settings/gpu-resource)
 
-At WasmEdge I worked with developers on how to package and run AI workloads across different environments. Sam Liu and I wrote about the runtime architecture. In a [local TinyLlama demo](https://www.youtube.com/watch?v=RH_oQJjYZHE&t=2161s), I walked through inference with Wasm and Rust.
+### What does a local agent actually remember?
+
+I tested Hermes Agent with two memory systems on the same Olares device, using one fictional kitchen renovation brief. The brief gave a delivery date for the cabinets. Had they arrived?
+
+- **MemPalace** retrieved the original note and its source identifier in a new conversation. For a question like “What did we agree to?”, that gave me a record I could check.
+- **Hindsight** linked facts across the brief and suggested next steps. It also treated a scheduled delivery date as proof that the cabinets had arrived. Imagine booking the installer on that basis.
+
+<details>
+<summary><strong>Try the memory test on Olares</strong></summary>
+
+1. Create a file containing just one line, “The supplier scheduled cabinet delivery for May 12.”
+2. Import the file into [MemPalace](https://www.olares.com/docs/use-cases/mempalace) and [Hindsight](https://www.olares.com/docs/use-cases/hindsight). Verify that each can retrieve it.
+3. Connect Hermes to one system at a time. In a fresh conversation, ask “Have the cabinets arrived? Show me the sentence that supports your answer.”
+4. Check whether the answer distinguishes a plan from a confirmed delivery and whether the quoted sentence matches your file.
+
+**Setup note.** Hindsight acknowledged my write while it was still in the queue. I adjusted embedding concurrency in Olares Router and the Hindsight timeouts, then inspected the stored text before testing recall.
+
+</details>
+
+[My side-by-side test](https://www.olares.com/blog/agent-memory-mempalace-vs-hindsight/) · [When Hermes needs an external memory service](https://www.olares.com/blog/hermes-agent-memory-hindsight/)
+
+### What people asked us about local AI
+
+At [GOSIM Paris 2026](https://www.olares.com/blog/olares-at-gosim-paris-2026/), conversations around the Olares One demo went beyond where files were stored. People wanted to know where agents executed tools and who controlled their permissions. My [BEYOND Expo Macau report](https://www.olares.com/blog/olares-at-beyond-expo-macau/) looks at the people who set up and support these systems for small teams once the hardware arrives.
+
+## Own Your AI
+
+**A project I’m exploring.** I want a small nonprofit to be able to hand its AI assistant to a new volunteer as easily as it hands over a folder of documents. Could the volunteer restore a backup on a different machine, switch tools and tell exactly what survived?
+
+- **Run on existing hardware.** Compare search, small local models and larger models on the same task. Publish memory use, wait time and mistakes so people can decide whether they need a GPU.
+- **Make context portable.** Keep documents, prompts, skills and memories in open formats. Show which items transferred, which changed and which the new tool could not read.
+- **Plan for the next maintainer.** Publish open-source tools, English and Chinese guides, and workshop exercises for upgrades, backups, migration and recovery. People should be able to use them independently of any commercial product.
+
+## From WasmEdge to local inference
+
+My work on portable AI started with helping developers package and run applications across different machines. Sam Liu and I wrote about [Rust and WebAssembly for language models](https://www.cncf.io/blog/2023/10/30/rust-webassembly-building-infrastructure-for-large-language-model-ecosystems/). You can [jump to my local TinyLlama demo](https://www.youtube.com/watch?v=RH_oQJjYZHE&t=2161s) to see that work in action.
 
 ## Open-source leadership and mentoring
 
@@ -50,7 +77,7 @@ At WasmEdge I worked with developers on how to package and run AI workloads acro
 | [KubeCon + CloudNativeCon, Open Source Summit and AI_dev China 2024](https://www.cncf.io/announcements/2024/06/11/cloud-native-computing-foundation-and-linux-foundation-release-line-up-for-kubecon-cloudnativecon-open-source-summit-ai_dev-china-2024/) | Program co-chair with Paco Xu and keynote speaker. Our committee of more than 55 reviewers evaluated 522 proposals for a bilingual program. |
 | [Kubernetes Community Days Beijing 2025](https://www.cncf.io/wp-content/uploads/2025/04/KCD-Beijing-2025-Transparency-Report-.pdf#page=14) | [Lead organizer](https://github.com/cncf/kubernetes-community-days/issues/608) and speaker on AI and Rust. The event brought together 39 speakers for 31 sessions, with 316 in-person check-ins. |
 | [Linux Foundation LFX Mentorship, 2025](https://github.com/WasmEdge/WasmEdge/issues/3986) | Co-mentor with Michael Yuan and Vivian Hu on a WasmEdge project to translate CNCF videos into Japanese, from timestamped transcripts to spoken technical terms. |
-| GOSIM | Lead organizer for the open-source AI conference, including work on GOSIM AI Paris. |
+| [GOSIM](https://www.olares.com/blog/olares-at-gosim-paris-2026/) | Lead organizer for the open-source AI conference, including work on GOSIM AI Paris. |
 | FOSDEM | Helped organize the WebAssembly track. |
 | [Open-source AI and WebAssembly meetups](https://github.com/second-state/meetups) | Helped organize events in Singapore and Silicon Valley. I also organize meetups on MCP and AI agents. |
 
