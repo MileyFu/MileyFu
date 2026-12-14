@@ -1,6 +1,6 @@
 # Miley Fu
 
-Director of Developer Relations at [Olares](https://github.com/beclab/Olares) · [CNCF Ambassador](https://www.cncf.io/people/ambassadors/#:~:text=Miley%20Fu) · Founding team, [WasmEdge](https://github.com/WasmEdge/WasmEdge)
+Director of Developer Relations at [Olares](https://github.com/beclab/Olares) · [CNCF Ambassador](https://www.cncf.io/people/ambassadors/?_sft_lf-country=cn&p=miley-fu) · Founding team, [WasmEdge](https://github.com/WasmEdge/WasmEdge)
 
 [Talks and speaker profile](https://sessionize.com/mileyfu/) · [LinkedIn](https://www.linkedin.com/in/mileyfu/) · [X](https://x.com/MileyFu) · [Technical writing](https://www.olares.com/blog/author/miley-fu/)
 
@@ -43,12 +43,13 @@ The pilot changed both precision and inference engine. The file size tells us ho
 
 At WasmEdge I worked with developers on how to package and run AI workloads across different environments. Sam Liu and I wrote about the runtime architecture. In a [local TinyLlama demo](https://www.youtube.com/watch?v=RH_oQJjYZHE&t=2161s), I walked through inference with Wasm and Rust.
 
-## Open-source leadership
+## Open-source leadership and mentoring
 
 | Community | My role |
 | --- | --- |
 | [KubeCon + CloudNativeCon, Open Source Summit and AI_dev China 2024](https://www.cncf.io/announcements/2024/06/11/cloud-native-computing-foundation-and-linux-foundation-release-line-up-for-kubecon-cloudnativecon-open-source-summit-ai_dev-china-2024/) | Program co-chair with Paco Xu and keynote speaker. Our committee of more than 55 reviewers evaluated 522 proposals for a bilingual program. |
-| [Kubernetes Community Days Beijing 2025](https://www.cncf.io/wp-content/uploads/2025/04/KCD-Beijing-2025-Transparency-Report-.pdf#page=14) | Lead organizer and speaker on AI and Rust. The event brought together 39 speakers for 31 sessions, with 316 in-person check-ins. |
+| [Kubernetes Community Days Beijing 2025](https://www.cncf.io/wp-content/uploads/2025/04/KCD-Beijing-2025-Transparency-Report-.pdf#page=14) | [Lead organizer](https://github.com/cncf/kubernetes-community-days/issues/608) and speaker on AI and Rust. The event brought together 39 speakers for 31 sessions, with 316 in-person check-ins. |
+| [Linux Foundation LFX Mentorship, 2025](https://github.com/WasmEdge/WasmEdge/issues/3986) | Co-mentor with Michael Yuan and Vivian Hu on a WasmEdge project to translate CNCF videos into Japanese, from timestamped transcripts to spoken technical terms. |
 | GOSIM | Lead organizer for the open-source AI conference, including work on GOSIM AI Paris. |
 | FOSDEM | Helped organize the WebAssembly track. |
 | [Open-source AI and WebAssembly meetups](https://github.com/second-state/meetups) | Helped organize events in Singapore and Silicon Valley. I also organize meetups on MCP and AI agents. |
