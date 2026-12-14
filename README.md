@@ -40,8 +40,7 @@ I tested Hermes Agent with two memory systems on the same Olares device, using o
 - **MemPalace** retrieved the original note and its source identifier in a new conversation. For a question like “What did we agree to?”, that gave me a record I could check.
 - **Hindsight** linked facts across the brief and suggested next steps. It also treated a scheduled delivery date as proof that the cabinets had arrived. Imagine booking the installer on that basis.
 
-<details>
-<summary><strong>Try the memory test on Olares</strong></summary>
+#### Try the memory test on Olares
 
 1. Create a file containing just one line, “The supplier scheduled cabinet delivery for May 12.”
 2. Import the file into [MemPalace](https://www.olares.com/docs/use-cases/mempalace) and [Hindsight](https://www.olares.com/docs/use-cases/hindsight). Verify that each can retrieve it.
@@ -49,8 +48,6 @@ I tested Hermes Agent with two memory systems on the same Olares device, using o
 4. Check whether the answer distinguishes a plan from a confirmed delivery and whether the quoted sentence matches your file.
 
 **Setup note.** Hindsight acknowledged my write while it was still in the queue. I adjusted embedding concurrency in Olares Router and the Hindsight timeouts, then inspected the stored text before testing recall.
-
-</details>
 
 [My side-by-side test](https://www.olares.com/blog/agent-memory-mempalace-vs-hindsight/) · [When Hermes needs an external memory service](https://www.olares.com/blog/hermes-agent-memory-hindsight/)
 
