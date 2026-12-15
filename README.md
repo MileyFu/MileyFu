@@ -8,9 +8,9 @@ I help people run AI on hardware they control. At Olares, I test local models an
 
 **How little hardware does a useful AI task need? What happens to your files and memories when you switch tools?**
 
-Before Olares, I spent more than six years on the founding team of [WasmEdge](https://github.com/WasmEdge/WasmEdge), a WebAssembly runtime in the Linux Foundation ecosystem. I organize open-source conferences and write in English and Chinese.
+Before Olares, I spent more than 7 years on the founding team of [WasmEdge](https://github.com/WasmEdge/WasmEdge), a WebAssembly runtime in the Linux Foundation ecosystem. I organize open-source conferences and write in English and Chinese.
 
-[Local AI at Olares](#local-ai-at-olares) · [Own Your AI](#own-your-ai) · [Community](#open-source-leadership-and-mentoring) · [Talks](#selected-talks) · [CNCF articles](#writing-and-translation-for-cncf)
+[Local AI at Olares](#local-ai-at-olares) · [Own Your AI](#own-your-ai) · [Community](#open-source-leadership-and-mentoring) · [Talks](#selected-talks) · [CNCF articles](#writing-and-translation-for-cncf-under-linux-foundation)
 
 ## Local AI at Olares
 
@@ -87,7 +87,7 @@ My work on portable AI started with helping developers package and run applicati
 
 Other speaking engagements include Open Source Summit Japan, KubeDay Singapore, CloudDay Italy, DevRelCon, Kubernetes Community Days in Beijing and Shenzhen, and AWS User Group events. [Speaker bio and contact](https://sessionize.com/mileyfu/)
 
-## Writing and translation for CNCF
+## Writing and translation for CNCF under Linux Foundation
 
 - [RustCoder and AI-assisted Rust learning](https://www.cncf.io/blog/2025/01/10/rustcoder-ai-assisted-rust-learning/) · With Vivian Hu
 - [Building infrastructure for LLMs with Rust and WebAssembly](https://www.cncf.io/blog/2023/10/30/rust-webassembly-building-infrastructure-for-large-language-model-ecosystems/) · With Sam Liu
