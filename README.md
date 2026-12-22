@@ -12,9 +12,7 @@ Before Olares, I spent more than 7 years on the founding team of [WasmEdge](http
 
 [Local AI at Olares](#local-ai-at-olares) · [Own Your AI](#own-your-ai) · [Community](#open-source-leadership-and-mentoring) · [Selected talks](https://github.com/MileyFu/MileyFu/blob/main/TALKS.md) · [Selected articles](https://github.com/MileyFu/MileyFu/blob/main/ARTICLES.md)
 
-> **[KCD Beijing + vLLM 2027](https://ocgroups.dev/cncf/group/kcd-beijing/event/emqx6ph) · March 20 · CFP opening soon**
->
-> We’re looking for **speakers, volunteers and sponsors**. Have a story about running inference on Kubernetes, or want to help make the event happen? [Get in touch with me](https://www.linkedin.com/in/mileyfu/).
+> **[KCD Beijing + vLLM 2027](https://ocgroups.dev/cncf/group/kcd-beijing/event/emqx6ph)** · [CFP opening soon](https://sessionize.com/kcd-beijing-vllm-2027/) and call for speakers/ volunteers and sponsors
 
 ## Local AI at Olares
 
@@ -77,8 +75,8 @@ My work on portable AI started with helping developers package and run applicati
 
 | Community | My role |
 | --- | --- |
-| [KCD Beijing + vLLM 2027](https://ocgroups.dev/cncf/group/kcd-beijing/event/emqx6ph) | **Organizer**. I’m helping bring together speakers, volunteers and sponsors for March 20 in Beijing. |
-| [KCD Beijing + vLLM 2026](https://ocgroups.dev/cncf/group/kcd-beijing/event/b4ryg9j) | **Organizer**. I helped the Kubernetes and vLLM communities put on a joint event about running AI inference on Kubernetes. |
+| [KCD Beijing + vLLM 2027](https://ocgroups.dev/cncf/group/kcd-beijing/event/emqx6ph) | **Organizer** · [CFP opening soon](https://sessionize.com/kcd-beijing-vllm-2027/) and call for speakers/ volunteers and sponsors |
+| [KCD Beijing + vLLM 2026](https://ocgroups.dev/cncf/group/kcd-beijing/event/b4ryg9j) | **Lead Organizer**. We received 98 proposals. 51 speakers delivered 45 sessions across three tracks (AI, Cloud Native and vLLM). We recorded 716 in-person check-ins and reached over 30,000 viewers across 10 livestream channels. |
 | [KubeCon + CloudNativeCon, Open Source Summit and AI_dev China 2024](https://www.cncf.io/announcements/2024/06/11/cloud-native-computing-foundation-and-linux-foundation-release-line-up-for-kubecon-cloudnativecon-open-source-summit-ai_dev-china-2024/) | Program co-chair with Paco Xu and keynote speaker. Over 55 committee members reviewed 500+ proposals for a bilingual program. |
 | [Kubernetes Community Days Beijing 2025](https://www.cncf.io/wp-content/uploads/2025/04/KCD-Beijing-2025-Transparency-Report-.pdf#page=14) | **[Lead organizer](https://github.com/cncf/kubernetes-community-days/issues/608)** and speaker on AI and Rust. The event brought together 39 speakers for 31 sessions, with 316 in-person check-ins. |
 | [KCD Shenzhen 2023](https://github.com/cncf/kubernetes-community-days/issues/503) | Organizing team member representing WasmEdge. |
