@@ -80,7 +80,9 @@ My work on portable AI started with helping developers package and run applicati
 | [Linux Foundation LFX Mentorship, 2025](https://github.com/WasmEdge/WasmEdge/issues/3986) | Co-mentor with Michael Yuan and Vivian Hu on a WasmEdge project to translate CNCF videos into Japanese, from timestamped transcripts to spoken technical terms. |
 | [GOSIM](https://www.olares.com/blog/olares-at-gosim-paris-2026/) | Lead organizer for the open-source AI conference, including work on GOSIM AI Paris. |
 | FOSDEM | Helped organize the WebAssembly track. |
-| [Open-source AI and WebAssembly meetups](https://github.com/second-state/meetups) | Helped organize events in Singapore and Silicon Valley. I also organize meetups on MCP and AI agents. |
+| [AI Tinkerers Beijing](https://beijing.aitinkerers.org/) | **[Chapter Lead](https://beijing.aitinkerers.org/organizers)**. I host meetups where local developers demo what they’ve built and explain how it works. |
+| [Open Source AI Meetup](https://www.meetup.com/ai-agents-meetup/) | **Organizer**. I bring developers and students together in Beijing to explore open models, MCP and AI agents running at the edge. |
+| [Open-source AI and WebAssembly meetups](https://github.com/second-state/meetups) | Helped organize events in Singapore and Silicon Valley. |
 
 ## [Selected talks](https://github.com/MileyFu/MileyFu/blob/main/TALKS.md)
 
@@ -90,6 +92,7 @@ My work on portable AI started with helping developers package and run applicati
 - **[To MCP or Not to MCP?](https://asia.communityovercode.org/2025/sessions/ai-904935.html)** · CommunityOverCode Asia 2025 · English. I compare MCP with custom APIs for connecting AI agents to tools.
 - **[Bridging the Language Divide](https://asia.communityovercode.org/2025/sessions/community-904940.html)** · CommunityOverCode Asia 2025 · Mandarin. How translated videos, subtitles and documentation help new contributors join a project.
 - **[Scaling AI with Wasm and Edge Computing](https://www.youtube.com/watch?v=6K4wY5DZCeY)** · KubeCon China 2025. A lightning talk on moving inference closer to users.
+- **[An MCP to Compile and Debug Your Rust Code](https://www.bilibili.com/video/BV1gejXzZEjH/)** · Rust China Tour Beijing Meetup 2025. I show how a coding agent can use MCP to get feedback from the Rust compiler. Bilibili · 中文.
 - **[AI 赋能 Rust 编程](https://www.bilibili.com/video/BV1pqovY9ERm/)** · KCD Beijing 2025. A live RustCoder demo in Mandarin. [YouTube](https://www.youtube.com/watch?v=hbAr_hMNf2o) · [Slides](https://github.com/cncf/presentations/blob/main/chinese/kcd-beijing/2025-03-15/AI/02-AI%20%E8%B5%8B%E8%83%BD%20Rust%20%E7%BC%96%E7%A8%8B%EF%BC%9A%E5%AE%9E%E6%97%B6%E6%8C%87%E5%AF%BC%E4%B8%8E%E4%B8%AA%E6%80%A7%E5%8C%96%E5%AD%A6%E4%B9%A0%E7%9A%84%E6%99%BA%E8%83%BD%E4%BD%93%20-Miley%20Fu.pdf)
 - **[Running LLMs in the Cloud](https://www.youtube.com/watch?v=HAcR3feJLiE)** · KubeCon + CloudNativeCon China 2024 keynote. I shared how I found my calling in open source and compared three ways to run language models.
 - **[AI Everywhere](https://asia.communityovercode.org/2024/sessions/ai-1001.html)** · CommunityOverCode Asia 2024 · Mandarin. I show how to run the same LLM application across CPUs and GPUs using WebAssembly.
