@@ -2,7 +2,7 @@
 
 **Local AI & open source** · Director of Developer Relations at [Olares](https://github.com/beclab/Olares)
 
-[My Olares articles](https://www.olares.com/blog/author/miley-fu/) · [Talks and workshops](https://sessionize.com/mileyfu/) · [CNCF Ambassador](https://www.cncf.io/people/ambassadors/?_sft_lf-country=cn&p=miley-fu) · [LinkedIn](https://www.linkedin.com/in/mileyfu/) · [X](https://x.com/MileyFu)
+[My Olares articles](https://www.olares.com/blog/author/miley-fu/) · [Speaker profile](https://sessionize.com/mileyfu/) · [CNCF Ambassador](https://www.cncf.io/people/ambassadors/?_sft_lf-country=cn&p=miley-fu) · [LinkedIn](https://www.linkedin.com/in/mileyfu/) · [X](https://x.com/MileyFu)
 
 I help people run AI on hardware they control. At Olares, I test local models and self-hosted agents, document what breaks, and write guides people can follow on their own machines.
 
@@ -10,13 +10,15 @@ I help people run AI on hardware they control. At Olares, I test local models an
 
 Before Olares, I spent more than 7 years on the founding team of [WasmEdge](https://github.com/WasmEdge/WasmEdge), a WebAssembly runtime in the Linux Foundation ecosystem. I organize open-source conferences and write in English and Chinese.
 
-[Local AI at Olares](#local-ai-at-olares) · [Own Your AI](#own-your-ai) · [Community](#open-source-leadership-and-mentoring) · [Talks](#selected-talks) · [CNCF articles](#writing-and-translation-for-cncf-under-linux-foundation)
+[Local AI at Olares](#local-ai-at-olares) · [Own Your AI](#own-your-ai) · [Community](#open-source-leadership-and-mentoring) · [Selected talks](https://github.com/MileyFu/MileyFu/blob/main/TALKS.md) · [Selected articles](https://github.com/MileyFu/MileyFu/blob/main/ARTICLES.md)
 
 ## Local AI at Olares
 
 [Olares OS](https://github.com/beclab/Olares) is an open-source personal cloud operating system built on Kubernetes. You can install it on compatible hardware you already own. [Olares One](https://one.olares.com/) is the machine I used for the experiments below.
 
 For my agent tests, I used three parts of Olares together. **Market** let me install the agent and memory tools. **Files** held the original documents. **Router** connected Hindsight to local chat and embedding models. When an answer surprised me, I could compare it with both the stored memory and the source document.
+
+[Watch my Olares demo at Open Source Summit Korea 2026](https://www.youtube.com/watch?v=E7WagttVUFM&t=739s) · The walkthrough starts at 12:19.
 
 ### Can a smaller model still do the job?
 
@@ -71,29 +73,47 @@ My work on portable AI started with helping developers package and run applicati
 
 | Community | My role |
 | --- | --- |
-| [KubeCon + CloudNativeCon, Open Source Summit and AI_dev China 2024](https://www.cncf.io/announcements/2024/06/11/cloud-native-computing-foundation-and-linux-foundation-release-line-up-for-kubecon-cloudnativecon-open-source-summit-ai_dev-china-2024/) | Program co-chair with Paco Xu and keynote speaker. Our committee of more than 55 reviewers evaluated 522 proposals for a bilingual program. |
+| [KubeCon + CloudNativeCon, Open Source Summit and AI_dev China 2024](https://www.cncf.io/announcements/2024/06/11/cloud-native-computing-foundation-and-linux-foundation-release-line-up-for-kubecon-cloudnativecon-open-source-summit-ai_dev-china-2024/) | Program co-chair with Paco Xu and keynote speaker. Over 55 committee members reviewed 500+ proposals for a bilingual program. |
 | [Kubernetes Community Days Beijing 2025](https://www.cncf.io/wp-content/uploads/2025/04/KCD-Beijing-2025-Transparency-Report-.pdf#page=14) | [Lead organizer](https://github.com/cncf/kubernetes-community-days/issues/608) and speaker on AI and Rust. The event brought together 39 speakers for 31 sessions, with 316 in-person check-ins. |
 | [Linux Foundation LFX Mentorship, 2025](https://github.com/WasmEdge/WasmEdge/issues/3986) | Co-mentor with Michael Yuan and Vivian Hu on a WasmEdge project to translate CNCF videos into Japanese, from timestamped transcripts to spoken technical terms. |
 | [GOSIM](https://www.olares.com/blog/olares-at-gosim-paris-2026/) | Lead organizer for the open-source AI conference, including work on GOSIM AI Paris. |
 | FOSDEM | Helped organize the WebAssembly track. |
 | [Open-source AI and WebAssembly meetups](https://github.com/second-state/meetups) | Helped organize events in Singapore and Silicon Valley. I also organize meetups on MCP and AI agents. |
 
-## Selected talks
+## [Selected talks](https://github.com/MileyFu/MileyFu/blob/main/TALKS.md)
 
-- **My Calling in Open Source Technology** · Keynote at [KubeCon + CloudNativeCon China 2024](https://www.cncf.io/wp-content/uploads/2024/10/KC24CN_Transparency_Report.pdf#page=4).
-- **[Building Serverless AI Workflows with Wasm + Rust](https://www.youtube.com/watch?v=RH_oQJjYZHE)** · From a Discord bot to local inference. The TinyLlama demo starts at 36:01.
-- **[Orchestrating Real-Time Multimodal AI Agents with Rust](https://www.youtube.com/watch?v=xmslOz2vq08)** · How speech recognition, language models and voice synthesis can be replaced independently.
-- **[Scaling AI with Wasm and Edge Computing](https://www.youtube.com/watch?v=6K4wY5DZCeY)** · A lightning talk about moving inference closer to users.
+- **[Open Source AI Agents on User-Owned Infrastructure](https://www.youtube.com/watch?v=E7WagttVUFM)** · Open Source Summit Korea 2026. I show how I run agents on Olares, connect tools through MCP and share a GPU on a single K3s node.
+- **[Rust Is the Language of AGI](https://www.youtube.com/watch?v=u3iCjz7p8aE)** · KubeCon North America 2025. How compiler errors can help an AI agent fix its own code. [Bilibili · 中文](https://www.bilibili.com/video/BV1eeSgByE74/)
+- **[Orchestrating Real-Time Multimodal AI Agents with Rust](https://www.youtube.com/watch?v=xmslOz2vq08)** · Open Source Summit Korea 2025. How to swap speech recognition, language models and voice synthesis independently.
+- **[Scaling AI with Wasm and Edge Computing](https://www.youtube.com/watch?v=6K4wY5DZCeY)** · KubeCon China 2025. A lightning talk on moving inference closer to users.
+- **[AI 赋能 Rust 编程](https://www.bilibili.com/video/BV1pqovY9ERm/)** · KCD Beijing 2025. A live RustCoder demo in Mandarin. [YouTube](https://www.youtube.com/watch?v=hbAr_hMNf2o) · [Slides](https://github.com/cncf/presentations/blob/main/chinese/kcd-beijing/2025-03-15/AI/02-AI%20%E8%B5%8B%E8%83%BD%20Rust%20%E7%BC%96%E7%A8%8B%EF%BC%9A%E5%AE%9E%E6%97%B6%E6%8C%87%E5%AF%BC%E4%B8%8E%E4%B8%AA%E6%80%A7%E5%8C%96%E5%AD%A6%E4%B9%A0%E7%9A%84%E6%99%BA%E8%83%BD%E4%BD%93%20-Miley%20Fu.pdf)
+- **[Running LLMs in the Cloud](https://www.youtube.com/watch?v=HAcR3feJLiE)** · KubeCon + CloudNativeCon China 2024 keynote. I shared how I found my calling in open source and compared three ways to run language models.
+- **[Building Serverless AI Workflows with Wasm + Rust](https://www.youtube.com/watch?v=RH_oQJjYZHE)** · Open Source Summit North America 2024. From a Discord bot to [running TinyLlama locally](https://www.youtube.com/watch?v=RH_oQJjYZHE&t=2161s).
 
-Other speaking engagements include Open Source Summit Japan, KubeDay Singapore, CloudDay Italy, DevRelCon, Kubernetes Community Days in Beijing and Shenzhen, and AWS User Group events. [Speaker bio and contact](https://sessionize.com/mileyfu/)
+[Browse talks, demos and interviews by year](https://github.com/MileyFu/MileyFu/blob/main/TALKS.md) · [Speaker bio and contact](https://sessionize.com/mileyfu/)
 
-## Writing and translation for CNCF under Linux Foundation
+## [Selected articles](https://github.com/MileyFu/MileyFu/blob/main/ARTICLES.md)
+
+### Local AI at Olares
+
+- [What MemPalace and Hindsight remember about the same project](https://www.olares.com/blog/agent-memory-mempalace-vs-hindsight/)
+- [Fine-tuning a support-ticket classifier on one GPU](https://www.olares.com/blog/unsloth-fine-tuning-olares/)
+- [When to add Hindsight to Hermes Agent](https://www.olares.com/blog/hermes-agent-memory-hindsight/)
+- Field reports from [BEYOND Expo Macau](https://www.olares.com/blog/olares-at-beyond-expo-macau/) and [GOSIM Paris](https://www.olares.com/blog/olares-at-gosim-paris-2026/)
+
+### Writing and translation for CNCF under Linux Foundation
 
 - [RustCoder and AI-assisted Rust learning](https://www.cncf.io/blog/2025/01/10/rustcoder-ai-assisted-rust-learning/) · With Vivian Hu
 - [Building infrastructure for LLMs with Rust and WebAssembly](https://www.cncf.io/blog/2023/10/30/rust-webassembly-building-infrastructure-for-large-language-model-ecosystems/) · With Sam Liu
 - [Inside the Open Source AI Meetup in Beijing](https://www.cncf.io/blog/2023/07/26/explore-open-source-ai-infra-for-large-language-models-highlights-from-the-open-source-ai-meetup-beijing/)
 - [A ChatGPT-powered code reviewer for open-source projects](https://www.cncf.io/blog/2023/06/06/a-chatgpt-powered-code-reviewer-bot-for-open-source-projects/)
 - [Introducing the Wasm landscape](https://www.cncf.io/blog/2023/09/06/introducing-the-wasm-landscape/) · Chinese translation with Vivian Hu
+
+### Rust and voice agents
+
+- [Building an open-source voice AI agent in Rust](https://dev.to/mileyfu/building-an-open-source-voice-ai-agent-in-rust-november-devlog-dynamic-prompts-firmware-ux-o29) · EchoKit development notes on dynamic prompts and firmware updates.
+
+[Browse selected articles and translations by year](https://github.com/MileyFu/MileyFu/blob/main/ARTICLES.md)
 
 ---
 
