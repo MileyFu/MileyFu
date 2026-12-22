@@ -12,6 +12,10 @@ Before Olares, I spent more than 7 years on the founding team of [WasmEdge](http
 
 [Local AI at Olares](#local-ai-at-olares) · [Own Your AI](#own-your-ai) · [Community](#open-source-leadership-and-mentoring) · [Selected talks](https://github.com/MileyFu/MileyFu/blob/main/TALKS.md) · [Selected articles](https://github.com/MileyFu/MileyFu/blob/main/ARTICLES.md)
 
+> **[KCD Beijing + vLLM 2027](https://ocgroups.dev/cncf/group/kcd-beijing/event/emqx6ph) · March 20 · CFP opening soon**
+>
+> We’re looking for **speakers, volunteers and sponsors**. Have a story about running inference on Kubernetes, or want to help make the event happen? [Get in touch with me](https://www.linkedin.com/in/mileyfu/).
+
 ## Local AI at Olares
 
 [Olares OS](https://github.com/beclab/Olares) is an open-source personal cloud operating system built on Kubernetes. You can install it on compatible hardware you already own. [Olares One](https://one.olares.com/) is the machine I used for the experiments below.
@@ -73,13 +77,15 @@ My work on portable AI started with helping developers package and run applicati
 
 | Community | My role |
 | --- | --- |
+| [KCD Beijing + vLLM 2027](https://ocgroups.dev/cncf/group/kcd-beijing/event/emqx6ph) | **Organizer**. I’m helping bring together speakers, volunteers and sponsors for March 20 in Beijing. |
+| [KCD Beijing + vLLM 2026](https://ocgroups.dev/cncf/group/kcd-beijing/event/b4ryg9j) | **Organizer**. I helped the Kubernetes and vLLM communities put on a joint event about running AI inference on Kubernetes. |
 | [KubeCon + CloudNativeCon, Open Source Summit and AI_dev China 2024](https://www.cncf.io/announcements/2024/06/11/cloud-native-computing-foundation-and-linux-foundation-release-line-up-for-kubecon-cloudnativecon-open-source-summit-ai_dev-china-2024/) | Program co-chair with Paco Xu and keynote speaker. Over 55 committee members reviewed 500+ proposals for a bilingual program. |
 | [Kubernetes Community Days Beijing 2025](https://www.cncf.io/wp-content/uploads/2025/04/KCD-Beijing-2025-Transparency-Report-.pdf#page=14) | **[Lead organizer](https://github.com/cncf/kubernetes-community-days/issues/608)** and speaker on AI and Rust. The event brought together 39 speakers for 31 sessions, with 316 in-person check-ins. |
-| Kubernetes Community Days (KCD) 2024 | **Lead organizer** |
 | [KCD Shenzhen 2023](https://github.com/cncf/kubernetes-community-days/issues/503) | Organizing team member representing WasmEdge. |
 | [Linux Foundation LFX Mentorship, 2025](https://github.com/WasmEdge/WasmEdge/issues/3986) | Co-mentor with Michael Yuan and Vivian Hu on a WasmEdge project to translate CNCF videos into Japanese, from timestamped transcripts to spoken technical terms. |
 | [GOSIM](https://www.olares.com/blog/olares-at-gosim-paris-2026/) | Lead organizer for the open-source AI conference, including work on GOSIM AI Paris. |
 | FOSDEM | Helped organize the WebAssembly track. |
+| [SF Edge AI / Personal AI Cloud](https://www.meetup.com/sf-ai-agents/) | **Organizer**. I bring developers together in San Francisco to explore how to run AI agents on their own hardware with open-source tools like Olares. |
 | [AI Tinkerers Beijing](https://beijing.aitinkerers.org/) | **[Chapter Lead](https://beijing.aitinkerers.org/organizers)**. I host meetups where local developers demo what they’ve built and explain how it works. |
 | [Open Source AI Meetup](https://www.meetup.com/ai-agents-meetup/) | **Organizer**. I bring developers and students together in Beijing to explore open models, MCP and AI agents running at the edge. |
 | [Open-source AI and WebAssembly meetups](https://github.com/second-state/meetups) | Helped organize events in Singapore and Silicon Valley. |
