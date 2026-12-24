@@ -1,0 +1,9 @@
+workload,model,condition,measurement,seconds,notes
+court_records,Muse Glimmer 1.5 30B,cold,prefill,1533,888953 input tokens
+court_records,Muse Glimmer 1.5 30B,cold,generation,189,4028 tokens including reasoning
+court_records,Muse Glimmer 1.5 30B,cold,total,1722,Includes prefill and generation
+court_records,Muse Glimmer 1.5 30B,follow_up_1,complete_reply,32.62,Over 99% input reuse and 90-word limit
+court_records,Muse Glimmer 1.5 30B,follow_up_2,complete_reply,22.54,Over 99% input reuse and 90-word limit
+court_records,Muse Glimmer 1.5 30B,follow_up_3,complete_reply,18.71,Over 99% input reuse and 90-word limit
+kitchen_5s,FastH3 v2 NVFP4,480p,prompt_to_saved_mp4,39.1,One run with stereo audio
+kitchen_5s,FastH3 v2 NVFP4,720p,prompt_to_saved_mp4,92.9,One run with stereo audio
