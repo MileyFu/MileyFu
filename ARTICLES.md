@@ -4,6 +4,7 @@
 
 ## 2026 · Local AI at Olares
 
+- **[Running an 889K-token prompt on a 24 GB laptop GPU](https://github.com/MileyFu/MileyFu/tree/main/articles/24gb-local-ai)** · December. I put 40 court documents into one prompt and checked the citations. Glimmer found the right docket entry but misread what it opposed.
 - **[MemPalace vs. Hindsight for Hermes Agent](https://www.olares.com/blog/agent-memory-mempalace-vs-hindsight/)** · December. I gave two memory systems the same renovation brief. One turned a scheduled delivery into a completed delivery. Here’s how I traced the answer back to the source.
 - **[Fine-tuning a local support-ticket classifier with Unsloth](https://www.olares.com/blog/unsloth-fine-tuning-olares/)** · November. I trained a small model on one GPU and compared the bf16 and 4-bit versions on the same 154 questions.
 - **[When Hermes Agent benefits from Hindsight](https://www.olares.com/blog/hermes-agent-memory-hindsight/)** · November. What Hermes already remembers, when to add an external memory service and how to set one up locally.
