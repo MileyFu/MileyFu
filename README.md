@@ -73,16 +73,40 @@ My work on portable AI started with helping developers package and run applicati
 
 ## Open-source leadership and mentoring
 
+### Conference Program Committees
+
+I co-chaired the program for [KubeCon + CloudNativeCon, Open Source Summit and AI_dev China 2024](https://www.cncf.io/announcements/2024/06/11/cloud-native-computing-foundation-and-linux-foundation-release-line-up-for-kubecon-cloudnativecon-open-source-summit-ai_dev-china-2024/) with Paco Xu and gave a keynote. Our committee of more than 55 members reviewed **500+ proposals** for a program in English and Chinese.
+
+| Year | Program Committee Member |
+| --- | --- |
+| 2025 | KubeCon + CloudNativeCon China · KubeCon + CloudNativeCon Japan |
+| 2024 | **KubeCon + CloudNativeCon North America** · KubeCon + CloudNativeCon India |
+| 2023 | KubeCon + CloudNativeCon + Open Source Summit China · Kubernetes Community Days |
+
+[Linux Foundation badges on Credly](https://www.credly.com/users/miley-fu/badges/credly)
+
+### Community Impact
+
+I served as **Lead Organizer** for KCD Beijing in [2025](https://github.com/cncf/kubernetes-community-days/issues/608) and 2026. In-person check-ins more than doubled, from **316 to 716**. We added a dedicated vLLM track alongside AI and Cloud Native in 2026.
+
+| Event | Proposals | Speakers | Sessions | In-person check-ins |
+| --- | ---: | ---: | ---: | ---: |
+| [Kubernetes Community Days Beijing 2025](https://www.cncf.io/wp-content/uploads/2025/04/KCD-Beijing-2025-Transparency-Report-.pdf#page=3) | 82 | 39 | 31 | 316 |
+| [KCD Beijing + vLLM 2026](https://ocgroups.dev/cncf/group/kcd-beijing/event/b4ryg9j) | 98 | 51 | 45 | 716 |
+
+In 2025, I spoke about [AI and Rust](https://www.bilibili.com/video/BV1pqovY9ERm/).
+
+In 2026, our livestreams reached **more than 30,000 viewers** across 10 channels.
+
+### Organizing and mentoring
+
 | Community | My role |
 | --- | --- |
 | [KCD Beijing + vLLM 2027](https://ocgroups.dev/cncf/group/kcd-beijing/event/emqx6ph) | **Organizer** · [CFP opening soon](https://sessionize.com/kcd-beijing-vllm-2027/) and call for speakers/ volunteers and sponsors |
-| [KCD Beijing + vLLM 2026](https://ocgroups.dev/cncf/group/kcd-beijing/event/b4ryg9j) | **Lead Organizer**. We received 98 proposals. 51 speakers delivered 45 sessions across three tracks (AI, Cloud Native and vLLM). We recorded 716 in-person check-ins and reached over 30,000 viewers across 10 livestream channels. |
-| [KubeCon + CloudNativeCon, Open Source Summit and AI_dev China 2024](https://www.cncf.io/announcements/2024/06/11/cloud-native-computing-foundation-and-linux-foundation-release-line-up-for-kubecon-cloudnativecon-open-source-summit-ai_dev-china-2024/) | Program co-chair with Paco Xu and keynote speaker. Over 55 committee members reviewed 500+ proposals for a bilingual program. |
-| [Kubernetes Community Days Beijing 2025](https://www.cncf.io/wp-content/uploads/2025/04/KCD-Beijing-2025-Transparency-Report-.pdf#page=14) | **[Lead organizer](https://github.com/cncf/kubernetes-community-days/issues/608)** and speaker on AI and Rust. The event brought together 39 speakers for 31 sessions, with 316 in-person check-ins. |
+| [FOSDEM 2025](https://archive.fosdem.org/2025/schedule/track/webassembly/) | Together with NTT engineers, I helped organize the [WebAssembly DevRoom](https://www.secondstate.io/articles/wasm-cfp-fosdem2025/) and reviewed talk proposals. |
 | [KCD Shenzhen 2023](https://github.com/cncf/kubernetes-community-days/issues/503) | Organizer and Wasm Track Lead |
 | [Linux Foundation LFX Mentorship, 2025](https://github.com/WasmEdge/WasmEdge/issues/3986) | Co-mentor with Michael Yuan and Vivian Hu on a WasmEdge project to translate CNCF videos into Japanese, from timestamped transcripts to spoken technical terms. |
 | [GOSIM](https://www.olares.com/blog/olares-at-gosim-paris-2026/) | Lead organizer for the open-source AI conference, including work on GOSIM AI Paris. |
-| [FOSDEM 2025](https://archive.fosdem.org/2025/schedule/track/webassembly/) | Together with NTT engineers, I helped organize the [WebAssembly DevRoom](https://www.secondstate.io/articles/wasm-cfp-fosdem2025/) and reviewed talk proposals. |
 | [SF Edge AI / Personal AI Cloud](https://www.meetup.com/sf-ai-agents/) | **Organizer**. I bring developers together in San Francisco to explore how to run AI agents on their own hardware with open-source tools like Olares. |
 | [AI Tinkerers Beijing](https://beijing.aitinkerers.org/) | **[Chapter Lead](https://beijing.aitinkerers.org/organizers)**. I host meetups where local developers demo what they’ve built and explain how it works. |
 | [Open Source AI Meetup](https://www.meetup.com/ai-agents-meetup/) | **Organizer**. I bring developers and students together in Beijing to explore open models, MCP and AI agents running at the edge. |
@@ -97,7 +121,7 @@ My work on portable AI started with helping developers package and run applicati
 - **[Bridging the Language Divide](https://asia.communityovercode.org/2025/sessions/community-904940.html)** · CommunityOverCode Asia 2025 · Mandarin. How translated videos, subtitles and documentation help new contributors join a project.
 - **[Scaling AI with Wasm and Edge Computing](https://www.youtube.com/watch?v=6K4wY5DZCeY)** · KubeCon China 2025. A lightning talk on moving inference closer to users.
 - **[An MCP to Compile and Debug Your Rust Code](https://www.bilibili.com/video/BV1gejXzZEjH/)** · Rust China Tour Beijing Meetup 2025. I show how a coding agent can use MCP to get feedback from the Rust compiler. Bilibili · 中文.
-- **[AI 赋能 Rust 编程](https://www.bilibili.com/video/BV1pqovY9ERm/)** · KCD Beijing 2025. A live RustCoder demo in Mandarin. [YouTube](https://www.youtube.com/watch?v=hbAr_hMNf2o) · [Slides](https://github.com/cncf/presentations/blob/main/chinese/kcd-beijing/2025-03-15/AI/02-AI%20%E8%B5%8B%E8%83%BD%20Rust%20%E7%BC%96%E7%A8%8B%EF%BC%9A%E5%AE%9E%E6%97%B6%E6%8C%87%E5%AF%BC%E4%B8%8E%E4%B8%AA%E6%80%A7%E5%8C%96%E5%AD%A6%E4%B9%A0%E7%9A%84%E6%99%BA%E8%83%BD%E4%BD%93%20-Miley%20Fu.pdf)
+- **[AI 赋能 Rust 编程](https://www.bilibili.com/video/BV1pqovY9ERm/)** · KCD Beijing 2025. [YouTube](https://www.youtube.com/watch?v=hbAr_hMNf2o) · [Slides](https://github.com/cncf/presentations/blob/main/chinese/kcd-beijing/2025-03-15/AI/02-AI%20%E8%B5%8B%E8%83%BD%20Rust%20%E7%BC%96%E7%A8%8B%EF%BC%9A%E5%AE%9E%E6%97%B6%E6%8C%87%E5%AF%BC%E4%B8%8E%E4%B8%AA%E6%80%A7%E5%8C%96%E5%AD%A6%E4%B9%A0%E7%9A%84%E6%99%BA%E8%83%BD%E4%BD%93%20-Miley%20Fu.pdf)
 - **[Running LLMs in the Cloud](https://www.youtube.com/watch?v=HAcR3feJLiE)** · KubeCon + CloudNativeCon China 2024 keynote. I shared how I found my calling in open source and compared three ways to run language models.
 - **[AI Everywhere](https://asia.communityovercode.org/2024/sessions/ai-1001.html)** · CommunityOverCode Asia 2024 · Mandarin. I show how to run the same LLM application across CPUs and GPUs using WebAssembly.
 - **[Building Serverless AI Workflows with Wasm + Rust](https://www.youtube.com/watch?v=RH_oQJjYZHE)** · Open Source Summit North America 2024. From a Discord bot to [running TinyLlama locally](https://www.youtube.com/watch?v=RH_oQJjYZHE&t=2161s).
