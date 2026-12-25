@@ -82,11 +82,11 @@ My work on portable AI started with helping developers package and run applicati
 | [KCD Shenzhen 2023](https://github.com/cncf/kubernetes-community-days/issues/503) | Organizer and Wasm Track Lead |
 | [Linux Foundation LFX Mentorship, 2025](https://github.com/WasmEdge/WasmEdge/issues/3986) | Co-mentor with Michael Yuan and Vivian Hu on a WasmEdge project to translate CNCF videos into Japanese, from timestamped transcripts to spoken technical terms. |
 | [GOSIM](https://www.olares.com/blog/olares-at-gosim-paris-2026/) | Lead organizer for the open-source AI conference, including work on GOSIM AI Paris. |
-| FOSDEM | Helped organize the WebAssembly track. |
+| [FOSDEM 2025](https://archive.fosdem.org/2025/schedule/track/webassembly/) | Together with NTT engineers, I helped organize the [WebAssembly DevRoom](https://www.secondstate.io/articles/wasm-cfp-fosdem2025/) and reviewed talk proposals. |
 | [SF Edge AI / Personal AI Cloud](https://www.meetup.com/sf-ai-agents/) | **Organizer**. I bring developers together in San Francisco to explore how to run AI agents on their own hardware with open-source tools like Olares. |
 | [AI Tinkerers Beijing](https://beijing.aitinkerers.org/) | **[Chapter Lead](https://beijing.aitinkerers.org/organizers)**. I host meetups where local developers demo what they’ve built and explain how it works. |
 | [Open Source AI Meetup](https://www.meetup.com/ai-agents-meetup/) | **Organizer**. I bring developers and students together in Beijing to explore open models, MCP and AI agents running at the edge. |
-| [Open-source AI and WebAssembly meetups](https://github.com/second-state/meetups) | Helped organize events in Singapore and Silicon Valley. |
+| [Open-source AI and Local AI Meetups](https://github.com/second-state/meetups) | I helped organize events in Singapore and Silicon Valley. In my [CNCF recap of the Beijing meetup](https://www.cncf.io/blog/2023/07/26/explore-open-source-ai-infra-for-large-language-models-highlights-from-the-open-source-ai-meetup-beijing/), I covered how quantization helps LLMs run on devices with limited memory. |
 
 ## [Selected talks](https://github.com/MileyFu/MileyFu/blob/main/TALKS.md)
 
