@@ -114,18 +114,9 @@ In 2026, our livestreams reached **more than 30,000 viewers** across 10 channels
 
 ## [Selected talks](https://github.com/MileyFu/MileyFu/blob/main/TALKS.md)
 
-- **[Open Source AI Agents on User-Owned Infrastructure](https://www.youtube.com/watch?v=E7WagttVUFM)** · Open Source Summit Korea 2026. I show how I run agents on Olares, connect tools through MCP and share a GPU on a single K3s node.
-- **[Rust Is the Language of AGI](https://www.youtube.com/watch?v=u3iCjz7p8aE)** · KubeCon North America 2025. How compiler errors can help an AI agent fix its own code. [Bilibili · 中文](https://www.bilibili.com/video/BV1eeSgByE74/)
-- **[Orchestrating Real-Time Multimodal AI Agents with Rust](https://www.youtube.com/watch?v=xmslOz2vq08)** · Open Source Summit Korea 2025. How to swap speech recognition, language models and voice synthesis independently.
-- **[To MCP or Not to MCP?](https://asia.communityovercode.org/2025/sessions/ai-904935.html)** · CommunityOverCode Asia 2025 · English. I compare MCP with custom APIs for connecting AI agents to tools.
-- **[Bridging the Language Divide](https://asia.communityovercode.org/2025/sessions/community-904940.html)** · CommunityOverCode Asia 2025 · Mandarin. How translated videos, subtitles and documentation help new contributors join a project.
-- **[Scaling AI with Wasm and Edge Computing](https://www.youtube.com/watch?v=6K4wY5DZCeY)** · KubeCon China 2025. A lightning talk on moving inference closer to users.
-- **[An MCP to Compile and Debug Your Rust Code](https://www.bilibili.com/video/BV1gejXzZEjH/)** · Rust China Tour Beijing Meetup 2025. I show how a coding agent can use MCP to get feedback from the Rust compiler. Bilibili · 中文.
 - **[AI 赋能 Rust 编程](https://www.bilibili.com/video/BV1pqovY9ERm/)** · KCD Beijing 2025. [YouTube](https://www.youtube.com/watch?v=hbAr_hMNf2o) · [Slides](https://github.com/cncf/presentations/blob/main/chinese/kcd-beijing/2025-03-15/AI/02-AI%20%E8%B5%8B%E8%83%BD%20Rust%20%E7%BC%96%E7%A8%8B%EF%BC%9A%E5%AE%9E%E6%97%B6%E6%8C%87%E5%AF%BC%E4%B8%8E%E4%B8%AA%E6%80%A7%E5%8C%96%E5%AD%A6%E4%B9%A0%E7%9A%84%E6%99%BA%E8%83%BD%E4%BD%93%20-Miley%20Fu.pdf)
-- **[Running LLMs in the Cloud](https://www.youtube.com/watch?v=HAcR3feJLiE)** · KubeCon + CloudNativeCon China 2024 keynote. I shared how I found my calling in open source and compared three ways to run language models.
-- **[AI Everywhere](https://asia.communityovercode.org/2024/sessions/ai-1001.html)** · CommunityOverCode Asia 2024 · Mandarin. I show how to run the same LLM application across CPUs and GPUs using WebAssembly.
-- **[Building Serverless AI Workflows with Wasm + Rust](https://www.youtube.com/watch?v=RH_oQJjYZHE)** · Open Source Summit North America 2024. From a Discord bot to [running TinyLlama locally](https://www.youtube.com/watch?v=RH_oQJjYZHE&t=2161s).
-- **AWS User Group** · Guest speaker at community meetups.
+- **[Deploying LLMs with WasmEdge](https://www.youtube.com/watch?v=oEDH4OfQIIk)** · The New Stack Makers, 2024. A live demo with Gemma.
+- **[Building Serverless AI Workflows with Wasm + Rust](https://www.youtube.com/watch?v=RH_oQJjYZHE)** · Open Source Summit North America 2024. [TinyLlama demo at 36:01](https://www.youtube.com/watch?v=RH_oQJjYZHE&t=2161s)
 
 [Browse talks, demos and interviews by year](https://github.com/MileyFu/MileyFu/blob/main/TALKS.md) · [Invite me to speak](https://sessionize.com/mileyfu/)
 
