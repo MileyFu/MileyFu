@@ -114,6 +114,14 @@ My work on portable AI started with helping developers package and run applicati
 - [When to add Hindsight to Hermes Agent](https://www.olares.com/blog/hermes-agent-memory-hindsight/)
 - Field reports from [BEYOND Expo Macau](https://www.olares.com/blog/olares-at-beyond-expo-macau/) and [GOSIM Paris](https://www.olares.com/blog/olares-at-gosim-paris-2026/)
 
+### [Second State](https://github.com/MileyFu/MileyFu/blob/main/SECOND-STATE.md)
+
+By my estimate, I wrote at least half of the articles in [Second State’s archive](https://www.secondstate.io/articles/). Many were published without individual bylines.
+
+In my [LlamaEdge translation tutorial](https://www.secondstate.io/articles/translation-agent/), I compared how three local models translated a Chinese introduction to the Forbidden City. Phi-3 Medium made a small but revealing mistake. It treated the name of one hall as another name for the whole palace complex.
+
+[Browse 188 team articles and tutorials by topic](https://github.com/MileyFu/MileyFu/blob/main/SECOND-STATE.md), including [running Hugging Face models locally](https://www.secondstate.io/articles/selfhost-huggingface-llms/), [generating JSON with a 0.6B model](https://www.secondstate.io/articles/osmosis-structure-0.6b/) and [connecting Cursor to a local DeepSeek model](https://www.secondstate.io/articles/deepseek-cursor/).
+
 ### Writing and translation for CNCF under Linux Foundation
 
 - [RustCoder and AI-assisted Rust learning](https://www.cncf.io/blog/2025/01/10/rustcoder-ai-assisted-rust-learning/) · With Vivian Hu
