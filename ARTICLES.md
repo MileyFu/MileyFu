@@ -30,7 +30,7 @@
 
 ## [Second State team archive](https://github.com/MileyFu/MileyFu/blob/main/SECOND-STATE.md)
 
-I estimate I wrote at least half of the posts in [Second State’s archive](https://www.secondstate.io/articles/). Many ran without bylines. I collected [188 articles and tutorials by topic](https://github.com/MileyFu/MileyFu/blob/main/SECOND-STATE.md), including work from colleagues and community contributors.
+I wrote more than 100 technical articles for [Second State](https://www.secondstate.io/articles/). I collected [188 articles and tutorials by topic](https://github.com/MileyFu/MileyFu/blob/main/SECOND-STATE.md), including work from colleagues and community contributors.
 
 - **Run a model on your own machine** · [Convert PyTorch weights to GGUF](https://www.secondstate.io/articles/convert-pytorch-to-gguf/) · [Run Hugging Face models with LlamaEdge](https://www.secondstate.io/articles/selfhost-huggingface-llms/) · [Generate images on a MacBook](https://www.secondstate.io/articles/flux1/)
 - **Try a smaller model** · [Osmosis 0.6B for JSON](https://www.secondstate.io/articles/osmosis-structure-0.6b/) · [DeepSeek R1 Distill Qwen 1.5B](https://www.secondstate.io/articles/deepseek-r1-distill-qwen/) · [SmolLM3 3B for multilingual tasks](https://www.secondstate.io/articles/smollm3/)

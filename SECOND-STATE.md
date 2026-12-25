@@ -2,7 +2,7 @@
 
 [Miley Fu](https://github.com/MileyFu) · [Selected articles by year](https://github.com/MileyFu/MileyFu/blob/main/ARTICLES.md) · [Second State archive](https://www.secondstate.io/articles/)
 
-At Second State, I wrote about how to run AI on hardware people already own. By my estimate, I wrote at least half of the posts in the archive. Many appeared without individual bylines.
+I wrote more than 100 technical articles for Second State.
 
 ## My writing and translations
 

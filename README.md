@@ -79,7 +79,7 @@ My work on portable AI started with helping developers package and run applicati
 | [KCD Beijing + vLLM 2026](https://ocgroups.dev/cncf/group/kcd-beijing/event/b4ryg9j) | **Lead Organizer**. We received 98 proposals. 51 speakers delivered 45 sessions across three tracks (AI, Cloud Native and vLLM). We recorded 716 in-person check-ins and reached over 30,000 viewers across 10 livestream channels. |
 | [KubeCon + CloudNativeCon, Open Source Summit and AI_dev China 2024](https://www.cncf.io/announcements/2024/06/11/cloud-native-computing-foundation-and-linux-foundation-release-line-up-for-kubecon-cloudnativecon-open-source-summit-ai_dev-china-2024/) | Program co-chair with Paco Xu and keynote speaker. Over 55 committee members reviewed 500+ proposals for a bilingual program. |
 | [Kubernetes Community Days Beijing 2025](https://www.cncf.io/wp-content/uploads/2025/04/KCD-Beijing-2025-Transparency-Report-.pdf#page=14) | **[Lead organizer](https://github.com/cncf/kubernetes-community-days/issues/608)** and speaker on AI and Rust. The event brought together 39 speakers for 31 sessions, with 316 in-person check-ins. |
-| [KCD Shenzhen 2023](https://github.com/cncf/kubernetes-community-days/issues/503) | Organizing team member representing WasmEdge. |
+| [KCD Shenzhen 2023](https://github.com/cncf/kubernetes-community-days/issues/503) | Organizer and Wasm Track Lead |
 | [Linux Foundation LFX Mentorship, 2025](https://github.com/WasmEdge/WasmEdge/issues/3986) | Co-mentor with Michael Yuan and Vivian Hu on a WasmEdge project to translate CNCF videos into Japanese, from timestamped transcripts to spoken technical terms. |
 | [GOSIM](https://www.olares.com/blog/olares-at-gosim-paris-2026/) | Lead organizer for the open-source AI conference, including work on GOSIM AI Paris. |
 | FOSDEM | Helped organize the WebAssembly track. |
@@ -116,7 +116,7 @@ My work on portable AI started with helping developers package and run applicati
 
 ### [Second State](https://github.com/MileyFu/MileyFu/blob/main/SECOND-STATE.md)
 
-By my estimate, I wrote at least half of the articles in [Second State’s archive](https://www.secondstate.io/articles/). Many were published without individual bylines.
+I wrote more than 100 technical articles for [Second State](https://www.secondstate.io/articles/).
 
 In my [LlamaEdge translation tutorial](https://www.secondstate.io/articles/translation-agent/), I compared how three local models translated a Chinese introduction to the Forbidden City. Phi-3 Medium made a small but revealing mistake. It treated the name of one hall as another name for the whole palace complex.
 
